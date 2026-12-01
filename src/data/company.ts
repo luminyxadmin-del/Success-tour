@@ -8,6 +8,7 @@ export const company = {
   phoneAlt: "+91 70039 51817",
   whatsapp: "+91 70039 51817",
   address: "C 13, Ground Floor, Kailas Vaibhav Complex, Vikhroli Parksite, Near Nagbaba Temple, LBS Marg, Vikhroli (W), Mumbai 400079",
+  addressKenya: "18, Westlands Road, Nairobi, Kenya",
   poBox: "",
   hours: "Mon–Fri: 8:00am – 6:00pm EAT · Sat: 9:00am – 2:00pm EAT",
   founded: 2008,
