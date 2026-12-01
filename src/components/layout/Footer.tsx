@@ -66,6 +66,7 @@ export default function Footer() {
           <h4 className="mb-4 text-sm font-semibold uppercase tracking-wider text-white">Get in Touch</h4>
           <ul className="space-y-3 text-sm">
             <li className="flex items-start gap-2.5"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-secondary" />{company.address}</li>
+            <li className="flex items-start gap-2.5"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-secondary" />{company.addressKenya}</li>
             <li className="flex items-center gap-2.5"><Phone className="h-4 w-4 shrink-0 text-secondary" /><a href={`tel:${company.phone.replace(/\s/g, "")}`} className="hover:text-accent">{company.phone}</a></li>
             <li className="flex items-center gap-2.5"><Mail className="h-4 w-4 shrink-0 text-secondary" /><a href={`mailto:${company.email}`} className="hover:text-accent">{company.email}</a></li>
           </ul>

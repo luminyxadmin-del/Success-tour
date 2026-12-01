@@ -18,9 +18,14 @@ export default function ContactPage() {
   const details = [
     {
       icon: MapPin,
-      label: "Visit us",
+      label: "Visit us – India",
       value: company.address,
       sub: company.poBox || undefined,
+    },
+    {
+      icon: MapPin,
+      label: "Visit us – Kenya",
+      value: company.addressKenya,
     },
     {
       icon: Phone,
@@ -40,6 +45,7 @@ export default function ContactPage() {
       icon: Clock,
       label: "Working hours",
       value: company.hours,
+      wide: true,
     },
   ];
 
@@ -140,7 +146,7 @@ export default function ContactPage() {
 
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {details.map((d, i) => (
-                  <Reveal key={d.label} delay={0.07 + i * 0.08}>
+                  <Reveal key={d.label} delay={0.07 + i * 0.08} className={d.wide ? "sm:col-span-2" : undefined}>
                     <div
                       className="flex h-full flex-col rounded-xl p-6"
                       style={{

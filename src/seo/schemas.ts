@@ -47,7 +47,7 @@ export const organizationSchema = {
   telephone: company.phone,
   address: {
     "@type": "PostalAddress",
-    streetAddress: company.address,
+    streetAddress: "18, Westlands Road",
     addressLocality: "Nairobi",
     addressCountry: "KE",
   },
